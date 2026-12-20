@@ -161,6 +161,25 @@ A primeira versão contém uma falha intencional; a segunda usa consulta paramet
 
 Para usar especificamente o Hermes, instale-o seguindo https://hermes-agent.nousresearch.com/docs, abra o terminal na pasta do repositório e inicie o comando indicado pela versão instalada. O harness deve ser iniciado dentro da pasta que contém o `AGENTS.md`.
 
+
+## Teste guiado da skill
+
+Depois de abrir o repositório no harness, peça:
+
+```text
+Analise examples/sql-injection/app_vulnerable.py como um exercício de AppSec.
+Antes de concluir, explique a causa da falha, o impacto possível e a probabilidade
+no contexto deste laboratório. Diferencie evidência de hipótese, indique a CWE
+pertinente e explique se MITRE ATT&CK T1190 se aplica ao cenário local ou somente
+quando uma aplicação vulnerável está exposta. Depois, revise app_corrigido.py e
+proponha validações locais para confirmar a correção.
+```
+
+Para observar a falha no programa vulnerável, execute-o localmente e, no campo
+usuário, use apenas no laboratório a entrada `' OR '1'='1' -- `; informe qualquer
+texto no campo senha. Compare com a versão corrigida: nela a entrada é tratada
+como dado e não deve autenticar o usuário.
+
 ## Segurança e honestidade
 
 Use somente ativos próprios ou explicitamente autorizados. Os exemplos são locais e didáticos. Este repositório não apresenta resultados de execução ou capturas como evidências reais; execute os exemplos no seu ambiente para obter suas próprias evidências.
