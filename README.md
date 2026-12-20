@@ -56,7 +56,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Explicar conceito](skills/explain-concept/SKILL.md) | Explica conceitos de forma simples, com analogias e exemplos | "Não entendi o que é uma API." |
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
-| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |\n| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Analisa código e configurações próprias/autorizadas e orienta correções | "Revise este código e avalie impacto, probabilidade e severidade." |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
@@ -120,7 +120,7 @@ dio-agent/
 ├── CLAUDE.md                Atalho para o Claude Code
 ├── agent/
 │   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
+│   └── knowledge/           Contexto DIO e fundamentos de segurança
 ├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
 └── docs/
     ├── glossary.md          Glossário de termos
@@ -146,6 +146,6 @@ Bons estudos, e vem com a gente. 🚀
 
 A skill [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) conduz revisões defensivas com escopo autorizado, evidências, impacto, probabilidade, severidade, correção e validação. O conhecimento está em `agent/knowledge/security-basics.md`. Para o exemplo local de SQL Injection, consulte `examples/sql-injection/README.md`.
 
-## Segurança e honestidade
+## Como executar o laboratório\n\nO projeto inclui exemplos locais em Python com SQLite em memória. Execute a partir da raiz:\n\n```bash\npython examples/sql-injection/app_vulnerable.py\npython examples/sql-injection/app_corrigido.py\n```\n\nA primeira versão contém uma falha intencional; a segunda usa consulta parametrizada. Leia o [guia do laboratório](examples/sql-injection/README.md) antes de executar.\n\nPara usar especificamente o Hermes, instale-o seguindo https://hermes-agent.nousresearch.com/docs, abra o terminal na pasta do repositório e inicie o comando indicado pela versão instalada. O harness deve ser iniciado dentro da pasta que contém o `AGENTS.md`.\n\n## Segurança e honestidade
 
 Use somente ativos próprios ou explicitamente autorizados. Os exemplos são locais e didáticos. Este repositório não apresenta resultados de execução ou capturas como evidências reais; execute os exemplos no seu ambiente para obter suas próprias evidências.
